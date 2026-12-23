@@ -55,7 +55,7 @@ export function MovieListPage() {
     <>
       <main className="mx-auto min-h-[720px] max-w-7xl px-6 py-9">
         <h1 className="mb-6 text-3xl font-extrabold text-gray-900">
-          영화 목록
+          지금 인기 있는 영화
         </h1>
 
         {isLoading ? (
